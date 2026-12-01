@@ -1,0 +1,20 @@
+{
+  "name": "sumit-e2e-automation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright E2E automation suite for Sum-IT (https://stg.sum-it.eu/)",
+  "scripts": {
+    "test": "playwright test",
+    "test:login": "playwright test tests/auth/login.spec.ts",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "@types/node": "^22.14.0",
+    "dotenv": "^16.5.0",
+    "typescript": "^5.8.2"
+  }
+}
